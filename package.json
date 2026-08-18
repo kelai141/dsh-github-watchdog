@@ -1,0 +1,26 @@
+{
+  "name": "@dsh-external/dsh-github-watchdog",
+  "version": "0.0.1",
+  "description": "A DeepSeek Harness Agent Preset plugin: session-scoped, read/comment-only GitHub repository watchdog that observes pull requests, CI, commits, and issues, then produces deduplicated security-aware preliminary analysis.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "files": [
+    "lib"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "agent-preset",
+    "github",
+    "watchdog",
+    "ci",
+    "pull-requests"
+  ],
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "node --test test/watchdog.test.mjs",
+    "prepack": "npm run build"
+  }
+}

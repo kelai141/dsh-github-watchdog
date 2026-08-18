@@ -1,0 +1,7 @@
+node_modules/
+lib/
+*.tgz
+*.log
+state.json
+watchdog.log
+.DS_Store
