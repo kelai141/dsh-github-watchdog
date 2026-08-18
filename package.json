@@ -8,6 +8,14 @@
     "lib"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kelai141/dsh-github-watchdog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kelai141/dsh-github-watchdog/issues"
+  },
+  "homepage": "https://github.com/kelai141/dsh-github-watchdog#readme",
   "keywords": [
     "deepseek-harness",
     "dsh",
